@@ -10,6 +10,6 @@ La palicacion que quiero reaflizar es programar para el serctor de la ferreteria
 
 5:-registro de cliente con cod_cliente,nombre,apellido,direccion con botn de agregar y eliminar.
 
-6:-consulta donde se realiza}ra la3 busqueda por producto o por fecha dependiendo donde se mostrara los datos que tenemos registrasd1f1sdos.
+6:-consulta donde se realizara la busqueda por producto o por fecha dependiendo donde se mostrara los datos que tenemos registrados.
 
 7:-servicios pequeña descripcion.
