@@ -8,6 +8,8 @@ La aplicación que quiero realizar es programar para el sector de la ferretería
 
 4:-tendrá información necesaria para recomendar los mejores productos y los mas vendidos.
 
-5:-se mostrara todos los productos que tengamos en la ferretería .
+5:-se mostrara todos los productos que tengamos en la ferretería y su descripciones.
 
 6:-servicios pequeña descripción.
+
+7:-formulario para contactarnos
